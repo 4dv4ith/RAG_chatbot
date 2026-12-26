@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded documents and generated data
+uploads/
+data/
+*.pdf
+*.faiss
+*.index
+*.pkl
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/

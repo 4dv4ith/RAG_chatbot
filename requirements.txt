@@ -1,0 +1,7 @@
+streamlit
+bcrypt
+pymupdf
+sentence-transformers
+faiss-cpu
+numpy
+ollama
